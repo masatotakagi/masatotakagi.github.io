@@ -34,16 +34,98 @@
 </ul>
 <br>
 <h3>Paid Features</h3>
-<ul>
-<li>Review Incorrect - review the questions that were answered incorrectly
-<li>Score Cards - view and review past scores and questions
-<li>Specific Numbers - customize the first and second number ranges
-<li>Mixed Operations - ability to have cards with mixed operators
-<li>Flash Card Mode - displays the answer instead of multiple choice (swipe up to mark the card correct, swipe down to mark the card incorrect)
-<li>Manual Entry Mode - type your answer instead of selecting from a choice of possible answers
-<li>Custom Cards - ability to create your own custom questions
-<li>Time Per Card - allows you to set a time limit for each card
-</ul>
+<button type="button" class="collapsible"><li>Review Incorrect - Practice the questions you missed</button>
+<div class="content">
+  <p>Practice the same cards again when you finish a set. Review every card, or just the ones you got wrong.</p>
+  <p>The Review button appears at the end of each completed set.</p>
+  <center>
+  <img border="none" style="border-radius: 25px; width: 200px;" vspace="5" src="ReviewIncorrect1.png" style="max-width:24%;height:auto;">
+  <img border="none" style="border-radius: 25px; width: 200px;" vspace="5" src="ReviewIncorrect2.png" style="max-width:24%;height:auto;">
+  </center>
+</div>
+
+<button type="button" class="collapsible"><li>Scores - See past scores and track progress</button>
+<div class="content">
+  <p>See your past scores and the questions from each set. You can review a whole set again, or just the questions you got wrong. Flip the Scores card over to see every question you've missed, all in one place.</p>
+  <p>Tap the star icon on the main screen to open Scores.</p>
+  <p>To clear your saved scores, open Settings, tap the arrow to flip the card, then tap Clear under Saved Scores.</p>
+  <center>
+  <img border="none" style="border-radius: 25px; width: 200px;" vspace="5" src="Scores1.png" style="max-width:24%;height:auto;">
+  <img border="none" style="border-radius: 25px; width: 200px;" vspace="5" src="Scores2.png" style="max-width:24%;height:auto;">
+  </center>
+</div>
+
+<button type="button" class="collapsible"><li>Specific Numbers - Choose the exact numbers to practice</button>
+<div class="content">
+  <p>Practice just the numbers you choose. Number Select, on the back of the Settings card, gives you two ways:</p>
+  <ul>
+    <li>Levels: pick one of 12 difficulty levels, from small single-digit numbers up to four-digit numbers.
+    <li>Specific: set your own number ranges. Choose a Min and a Max for the First Number and for the Second Number. Addition, subtraction, multiplication and division each have their own ranges. For division, the ranges are for the divisor and the quotient.
+  </ul>
+  <center>
+  <img border="none" style="border-radius: 25px; width: 200px;" vspace="5" src="NumberSelect1.png" style="max-width:24%;height:auto;">
+  <img border="none" style="border-radius: 25px; width: 200px;" vspace="5" src="NumberSelect2.png" style="max-width:24%;height:auto;">
+  </center>
+</div>
+
+<button type="button" class="collapsible"><li>Mixed Operations - Mix +, −, × and ÷ in one set</button>
+<div class="content">
+  <p>Mix different operations in the same set of cards. Choose from:</p>
+  <ol>
+    <li>Addition and Subtraction
+    <li>Multiplication and Division
+    <li>All four operations
+  </ol>
+  <p>To find them, tap the arrow icon on the main screen or swipe sideways.</p>
+  <center>
+  <img border="none" style="border-radius: 25px; width: 200px;" vspace="5" src="MixedOperations.png" style="max-width:24%;height:auto;">
+  </center>
+</div>
+
+<button type="button" class="collapsible"><li>Speech Input - Answer out loud with your voice</button>
+<div class="content">
+  <p>Say your answer out loud! The app listens and checks it for you.  Choose Speech Input under Answer Mode in Settings.</p>
+  <center>
+  <img border="none" style="border-radius: 25px; width: 200px;" vspace="5" src="SpeechInput.png" style="max-width:24%;height:auto;">
+  </center>
+</div>
+
+<button type="button" class="collapsible"><li>Flash Cards - Classic flash cards for memorizing</button>
+<div class="content">
+  <p>See the answer on the back of the card instead of choosing from multiple answers.  Tap the card to turn it over, then swipe up if you got it right or down if you got it wrong.  Great for memorizing math facts.  Choose Flash Card under Answer Mode in Settings.</p>
+  <center>
+  <img border="none" style="border-radius: 25px; width: 200px;" vspace="5" src="FlashCard1.png" style="max-width:24%;height:auto;">
+  <img border="none" style="border-radius: 25px; width: 200px;" vspace="5" src="FlashCard2.png" style="max-width:24%;height:auto;">
+  </center>
+</div>
+
+<button type="button" class="collapsible"><li>Manual Entry - Type the answer on a keypad</button>
+<div class="content">
+  <p>Type your answer on a keypad instead of choosing from multiple answers.  Choose Manual Entry under Answer Mode in Settings.</p>
+  <center>
+  <img border="none" style="border-radius: 25px; width: 200px;" vspace="5" src="ManualEntry1.png" style="max-width:24%;height:auto;">
+  <img border="none" style="border-radius: 25px; width: 200px;" vspace="5" src="ManualEntry2.png" style="max-width:24%;height:auto;">
+  </center>
+</div>
+
+<button type="button" class="collapsible"><li>Custom Cards - Make your own card sets</button>
+<div class="content">
+  <p>Make your own math cards. Type in the exact questions you want to practice and save them as a set. You can make as many sets as you like.  To find Custom Cards, tap the arrow icon on the main screen or swipe sideways.</p>
+  <center>
+  <img border="none" style="border-radius: 25px; width: 200px;" vspace="5" src="CustomCards1.png" style="max-width:24%;height:auto;">
+  <img border="none" style="border-radius: 25px; width: 200px;" vspace="5" src="CustomCards2.png" style="max-width:24%;height:auto;">
+  </center>
+</div>
+
+<button type="button" class="collapsible"><li>Time Per Card - Add a time limit to each card</button>
+<div class="content">
+  <p>Set a time limit for each card.  If a card isn't answered correctly in time, it's marked wrong and the next card appears.  Turn it on under Time Per Card in Settings.</p>
+  <center>
+  <img border="none" style="border-radius: 25px; width: 200px;" vspace="5" src="TimePerCard1.png" style="max-width:24%;height:auto;">
+  <img border="none" style="border-radius: 25px; width: 200px;" vspace="5" src="TimePerCard2.png" style="max-width:24%;height:auto;">
+  </center>
+</div>
+
 </td></tr>
 
 <tr><td>
