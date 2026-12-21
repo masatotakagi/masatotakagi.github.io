@@ -9,6 +9,29 @@
 <meta name="description" content="Big Red Apps is the developer of educational apps including Big Math Flash Cards and Big Alphabet Cards.  Highly rated by teachers, parents and kids of all ages!  Available for download in the Apple App Store and Google Play Store.">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+<style>
+.store-row {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 24px;
+  flex-wrap: nowrap;
+}
+.store-item {
+  text-align: center;
+  flex: 0 0 auto;
+  max-width: 140px;
+}
+.store-item img {
+  width: 75px !important;
+  height: 75px !important;
+  max-width: none !important;
+  flex-shrink: 0;
+  display: block;
+  margin: 0 auto 8px auto;
+}
+</style>
+
 </head>
 
 <body>
@@ -274,22 +297,18 @@ The School Version or the "In App Purchase" is required to use this feature.</p>
 </td></tr>
 
 <tr><td>
-<center>
-<table style="border-collapse: collapse; width: auto;">
-<tr>
-<td align="center" style="padding: 0 12px;">
-<a target="new" border="none" href="https://play.google.com/store/apps/details?id=com.bigredapps.mathcardsschool&hl=en_US">
-<img border="none" style="border-radius: 50%; clip-path: circle(50%); width: 75px; height: 75px; object-fit: cover;" hspace="6" align="middle" src="MathCardsAppIconSchoolAndroid.png"></a>
-<h4 style="font-size: clamp(14px, 2vw, 20px);">School Version</h4>
-</td>
-<td align="center" style="padding: 0 12px;">
-<a target="new" border="none" href="https://play.google.com/store/apps/details?id=com.bigredapps.mathcards&hl=en_US">
-<img border="none" style="border-radius: 50%; clip-path: circle(50%); width: 75px; height: 75px; object-fit: cover;" hspace="6" align="middle" src="MathCardsAppIconFreeAndroid.png"></a>
-<h4 style="font-size: clamp(14px, 2vw, 20px);">Free Version</h4>
-</td>
-</tr>
-</table>
-</center>
+<div class="store-row">
+  <div class="store-item">
+    <a target="new" border="none" href="https://play.google.com/store/apps/details?id=com.bigredapps.mathcardsschool&hl=en_US">
+    <img border="none" style="border-radius: 50%; clip-path: circle(50%); width: 75px; height: 75px; object-fit: cover;" src="MathCardsAppIconSchoolAndroid.png"></a>
+    <h4 style="font-size: clamp(14px, 2vw, 20px);">School Version</h4>
+  </div>
+  <div class="store-item">
+    <a target="new" border="none" href="https://play.google.com/store/apps/details?id=com.bigredapps.mathcards&hl=en_US">
+    <img border="none" style="border-radius: 50%; clip-path: circle(50%); width: 75px; height: 75px; object-fit: cover;" src="MathCardsAppIconFreeAndroid.png"></a>
+    <h4 style="font-size: clamp(14px, 2vw, 20px);">Free Version</h4>
+  </div>
+</div>
 <br>
 </td></tr>
 
@@ -302,22 +321,18 @@ The School Version or the "In App Purchase" is required to use this feature.</p>
 </td></tr>
 
 <tr><td>
-<center>
-<table style="border-collapse: collapse; width: auto;">
-<tr>
-<td align="center" style="padding: 0 12px;">
-<a target="new" border="none" href="https://itunes.apple.com/us/app/big-math-flash-cards-school/id1156731220?ls=1&mt=8">
-<img border="none" style="border-radius: 15px; width: 75px;" hspace="6" align="middle" src="MathCardsAppIconSchool.png"></a>
-<h4 style="font-size: clamp(14px, 2vw, 20px);">School Version</h4>
-</td>
-<td align="center" style="padding: 0 12px;">
-<a target="new" border="none" href="https://itunes.apple.com/us/app/math-cards-flash-flashcards/id929492658?ls=1&mt=8">
-<img border="none" style="border-radius: 15px; width: 75px;" hspace="6" align="middle" src="MathCardsAppIconFree.png"></a>
-<h4 style="font-size: clamp(14px, 2vw, 20px);">Free Version</h4>
-</td>
-</tr>
-</table>
-</center>
+<div class="store-row">
+  <div class="store-item">
+    <a target="new" border="none" href="https://itunes.apple.com/us/app/big-math-flash-cards-school/id1156731220?ls=1&mt=8">
+    <img border="none" style="border-radius: 15px; width: 75px;" src="MathCardsAppIconSchool.png"></a>
+    <h4 style="font-size: clamp(14px, 2vw, 20px);">School Version</h4>
+  </div>
+  <div class="store-item">
+    <a target="new" border="none" href="https://itunes.apple.com/us/app/math-cards-flash-flashcards/id929492658?ls=1&mt=8">
+    <img border="none" style="border-radius: 15px; width: 75px;" src="MathCardsAppIconFree.png"></a>
+    <h4 style="font-size: clamp(14px, 2vw, 20px);">Free Version</h4>
+  </div>
+</div>
 <br>
 </td></tr>
 
